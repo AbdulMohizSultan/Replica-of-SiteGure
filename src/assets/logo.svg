@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Circle background (subtle) -->
+  <circle cx="50" cy="50" r="46" stroke="#10B981" stroke-width="2" stroke-dasharray="4 4" fill="#F0FDF4" />
+  
+  <!-- Rocket Body -->
+  <path d="M50 20 C60 35 60 55 58 70 L42 70 C40 55 40 35 50 20 Z" fill="#10B981" />
+  <path d="M50 20 C55 35 55 55 50 70 L42 70 C40 55 40 35 50 20 Z" fill="#059669" />
+  
+  <!-- Rocket Tip / Window -->
+  <circle cx="50" cy="40" r="5" fill="#FFFFFF" />
+  <circle cx="50" cy="40" r="3" fill="#38BDF8" />
+  
+  <!-- Rocket Fins -->
+  <path d="M42 60 L30 75 C30 75 35 75 42 70 Z" fill="#047857" />
+  <path d="M58 60 L70 75 C70 75 65 75 58 70 Z" fill="#047857" />
+  
+  <!-- Flame / Exhaust -->
+  <path d="M47 72 L50 85 L53 72 Z" fill="#F59E0B" />
+  <path d="M48 72 L50 80 L52 72 Z" fill="#EF4444" />
+</svg>
